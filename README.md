@@ -72,38 +72,38 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 
 ### 1. ภาพรวมความสัมพันธ์ของตัวแปร (Correlation Matrix)
 
-![Correlation_Matrix](Correlation_Matrix)
+![Correlation_Matrix](Correlation_Matrix.png)
 
 จากกราฟ Heatmap แสดงให้เห็นถึงความสัมพันธ์ระหว่างตัวแปรต่างๆ กับ `AI Automation Risk (%)` โดยพบว่า:
 - ในทุกตัวแปรมีความสัมพันธ์ต่อ AI Automation Risk (%) ในระดับที่ต่ำมาก
 
 ### 2. ความสัมพันธ์ระหว่าง AI Impact Level ที่มีต่อ AI Automation Risk (%)
 
-![AI_Impact_Level](AI_Impact_Level)
+![AI_Impact_Level](AI_Impact_Level.png)
 
 คำอธิบาย:
 
 ### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
 
-![Job_Status](Job_Status)
+![Job_Status](Job_Status.png)
 
 คำอธิบาย:
 
 ### 3. ความสัมพันธ์ระหว่าง Experience Required ที่มีต่อ AI Automation Risk (%)
 
-![Experience_Required](Experience_Required)
+![Experience_Required](Experience_Required.png)
 
 คำอธิบาย:
 
 ### 4. ความสัมพันธ์ระหว่าง Education Level ที่มีต่อ AI Automation Risk (%)
 
-![Education_Level](Education_Level)
+![Education_Level](Education_Level.png)
 
 คำอธิบาย:
 
 ### 5. 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุด
 
-![TopHigh10](TopHigh10)
+![TopHigh10](TopHigh10.png)
 
 ## 8.บทสรุป (Conclusion)
 จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่ข้อมูลมีลักษณะการกระจายแบบสม่ำเสมอ ดังนั้นจากข้อมูลใน Dataset นี้ในการตัดสินใจเลือกนำ AI มาใช้แทนที่แรงงานบางตำแหน่งควรพิจารณาจากค่า AI Automation Risk (%) ที่มีระดับสูงและทำการวิเคราะห์ข้อมูลรายตำแหน่งแทน
