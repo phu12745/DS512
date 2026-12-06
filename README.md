@@ -8,22 +8,16 @@
 
 ## 2. วัตถุประสงค์ (Objectives)
 SMART Objectives: ในมุมมองของผู้บริหารต้องการวิเคราะห์ลักษณะของตำแหน่งงาน (เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location) ที่จะสามารถใช้ AI ทำงานแทนได้ ซึ่งจะวิเคราะห์จากความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%) เพื่อนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งและลดต้นทุนด้านแรงงานโดยดำเนินการให้แล้วเสร็จภายใน 3 เดือน
- 
- - S : การวิเคราะห์ความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%)
- - M : ค่าความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีผลต่อ AI Automation Risk (%), ค่า AI Automation Risk (%) ของตำแหน่งงานที่แตกต่างกันตามลักษณะต่างๆ
- - A : วิเคราะห์ข้อมูลจาก Dataset ที่มีข้อมูลเพียงพอ
- - R : ผลการวิเคราะห์ช่วยสนับสนุนการตัดสินใจของผู้บริหารเกี่ยวกับการเลือกนำ AI มาใช้แทนที่บางตำแหน่งเพื่อลดต้นทุนด้านแรงงาน
- - T : กำหนดระยะเวลาดำเนินการให้แล้วเสร็จภายใน 3 เดือน
+- S : การวิเคราะห์ความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%)
+- M : ค่าความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%), ค่า AI Automation Risk (%) ของตำแหน่งงาน
+- A : การวิเคราะห์ข้อมูลจาก Dataset ที่มีข้อมูลเพียงพอ
+- R : ผลการวิเคราะห์ช่วยสนับสนุนการตัดสินใจของผู้บริหารเกี่ยวกับการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งเพื่อลดต้นทุนด้านแรงงานในองค์กร
+- T : กำหนดระยะเวลาดำเนินการให้แล้วเสร็จภายใน 3 เดือน
 
 ## 3. คำถามและสมมติฐาน (Questions & Hypothesis)
 **คำถาม (Questions)**
-คำถามเชิงวิเคราะห์ระดับความเสี่ยงของลักษณะงาน
- - ตำแหน่งงานใดที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด 10 อันดับแรก
- - ตำแหน่งงานแต่ละ Industry มีผลให้ค่าเฉลี่ย AI Automation Risk (%) ต่างกันหรือไม่
- - ตำแหน่งงานแต่ละ Location มีผลให้ค่าเฉลี่ย AI Automation Risk (%) ต่างกันหรือไม่
- - ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Increasing และ Unchanging ใช่หรือไม่
-
-คำถามเชิงวิเคราะห์ความสัมพันธ์ของลักษณะงาน
+- ตำแหน่งงานใดที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด 10 อันดับแรก
+- ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Increasing และ Unchanging ใช่หรือไม่
 - AI Exposure (%) ที่มี AI Impact Level : High น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk(%) มากกว่า AI Exposure (%) ที่มี AI Impact Level : Moderate และ Low ตามลำดับใช่หรือไม่
 - Remote Work Ratio (%) น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk (%) ใช่หรือไม่
 - ยิ่ง Experience Required (Years) อยู่ในระดับน้อยลง ยิ่งส่งผลให้ AI Automation Risk (%) มากขึ้นใช่หรือไม่
@@ -76,29 +70,40 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 ## 7.ผลการวิเคราะห์ข้อมูล (Results)
 จากการวิเคราะห์ข้อมูลผ่านกราฟต่างๆ สามารถสรุปความสัมพันธ์ของตัวแปรที่สำคัญได้ดังนี้:
 
-1. ภาพรวมความสัมพันธ์ของตัวแปร (Correlation Matrix)
+### 1. ภาพรวมความสัมพันธ์ของตัวแปร (Correlation Matrix)
 
-![Correlation Matrix](Correlation%20Heatmap.png)
+![Correlation_Matrix](Correlation_Matrix)
 
 จากกราฟ Heatmap แสดงให้เห็นถึงความสัมพันธ์ระหว่างตัวแปรต่างๆ กับ `AI Automation Risk (%)` โดยพบว่า:
+- ในทุกตัวแปรมีความสัมพันธ์ต่อ AI Automation Risk (%) ในระดับที่ต่ำมาก
 
-- ในทุกตัวแปรแทบจะไม่มีความสัมพันธ์ต่อ AI Automation Risk (%)
+### 2. ความสัมพันธ์ระหว่าง AI Impact Level ที่มีต่อ AI Automation Risk (%)
 
-2. ความสัมพันธ์ระหว่าง AI Impact Level ที่มีต่อ AI Automation Risk (%)
+![AI_Impact_Level](AI_Impact_Level)
 
+คำอธิบาย:
 
-3. ความสัมพันธ์ระหว่าง Education Level ที่มีต่อ AI Automation Risk (%)
+### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
 
+![Job_Status](Job_Status)
 
-4. 10 อันดับ Job Title ที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด
+คำอธิบาย:
 
+### 3. ความสัมพันธ์ระหว่าง Experience Required ที่มีต่อ AI Automation Risk (%)
 
-5. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Industry
+![Experience_Required](Experience_Required)
 
+คำอธิบาย:
 
-6. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Location
+### 4. ความสัมพันธ์ระหว่าง Education Level ที่มีต่อ AI Automation Risk (%)
 
+![Education_Level](Education_Level)
 
+คำอธิบาย:
+
+### 5. 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุด
+
+![TopHigh10](TopHigh10)
 
 ## 8.บทสรุป (Conclusion)
-จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่า Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่แทบจะไม่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) และไม่สามารถนำมาใช้เป็นเกณฑ์ในการนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้
+จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่ข้อมูลมีลักษณะการกระจายแบบสม่ำเสมอ ดังนั้นจากข้อมูลใน Dataset นี้ในการตัดสินใจเลือกนำ AI มาใช้แทนที่แรงงานบางตำแหน่งควรพิจารณาจากค่า AI Automation Risk (%) ที่มีระดับสูงและทำการวิเคราะห์ข้อมูลรายตำแหน่งแทน
