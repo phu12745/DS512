@@ -78,8 +78,6 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 
 1. ภาพรวมความสัมพันธ์ของตัวแปร (Correlation Matrix)
 
-![Correlation Heatmap](https://drive.google.com/file/d/1WdHrUdFaFGQJvnuUDA-0DuF8g9zC83UT/view?usp=sharing)
-
 จากกราฟ Heatmap แสดงให้เห็นถึงความสัมพันธ์ระหว่างตัวแปรต่างๆ กับ `AI Automation Risk (%)` โดยพบว่า:
 
 - ในทุกตัวแปรแทบจะไม่มีความสัมพันธ์ต่อ AI Automation Risk (%)
