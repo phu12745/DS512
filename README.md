@@ -7,7 +7,7 @@
 ในปัจจุบันปัญญาประดิษฐ์ (AI) กำลังมีบทบาทสำคัญมากขึ้นเรื่อยๆในสังคมการทำงานและการดำเนินการด้านธุรกิจโดยเฉพาะการนำ AI มาประยุกต์ใช้ในการปฏิบัติงาน ซึ่งสามารถที่จะช่วยในการลดระยะเวลาในการทำงาน เพิ่มประสิทธิภาพในการทำงานและช่วยลดต้นทุนด้านแรงงานในองค์กรได้ ดังนั้นองค์กรจึงจำเป็นต้องมีข้อมูลและเครื่องมือช่วยวิเคราะห์เพื่อประเมินความเป็นไปได้ในการนำ AI มาใช้ทดแทนแรงงานในแต่ละตำแหน่งงานอย่างเหมาะสม
 
 ## 2. วัตถุประสงค์ (Objectives)
-SMART Objectives: ในมุมมองของผู้บริหารต้องการวิเคราะห์ลักษณะของตำแหน่งงาน (เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location) ที่จะสามารถใช้ AI ทำงานแทนได้ ซึ่งจะวิเคราะห์จากความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%) เพื่อนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งและลดต้นทุนด้านแรงงานโดยดำเนินการให้แล้วเสร็จภายใน 3 เดือน
+SMART Objectives: ในมุมมองของผู้บริหารต้องการวิเคราะห์ลักษณะของตำแหน่งงาน (เช่น Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level) ที่จะสามารถใช้ AI ทำงานแทนได้ ซึ่งจะวิเคราะห์จากความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%) เพื่อนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งและลดต้นทุนด้านแรงงานโดยดำเนินการให้แล้วเสร็จภายใน 3 เดือน
 - S : การวิเคราะห์ความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%)
 - M : ค่าความสัมพันธ์ของลักษณะของตำแหน่งงานที่มีต่อค่า AI Automation Risk (%), ค่า AI Automation Risk (%) ของตำแหน่งงาน
 - A : การวิเคราะห์ข้อมูลจาก Dataset ที่มีข้อมูลเพียงพอ
@@ -22,11 +22,9 @@ SMART Objectives: ในมุมมองของผู้บริหาร�
 - Remote Work Ratio (%) น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk (%) ใช่หรือไม่
 - ยิ่ง Experience Required (Years) อยู่ในระดับน้อยลง ยิ่งส่งผลให้ AI Automation Risk (%) มากขึ้นใช่หรือไม่
 - ยิ่ง Education Level อยู่ในระดับน้อยลง ยิ่งส่งผลให้ AI Automation Risk (%) มากขึ้นใช่หรือไม่
-- Job Growth Rate มีความสัมพันธ์อย่างไรต่อค่า AI Automation Risk (%)
-- Gender Diversity มีความสัมพันธ์อย่างไรต่อค่า AI Automation Risk (%)
 
 **สมมติฐาน (Hypothesis)**
-Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) และสามารถนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้
+Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) และสามารถนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้
 
 ## 4. แหล่งที่มาของข้อมูล (Data Source)
 **Dataset 1**
@@ -105,10 +103,8 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 
 คำอธิบาย: ค่าเฉลี่ยของ Education Level ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
-
-
 ## 8.บทสรุป (Conclusion)
-จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่เป็นข้อมูลที่มีลักษณะการกระจายแบบสม่ำเสมอโดยไม่มีค่าช่วงใดช่วงหนึ่งกระจุกตัวมากเป็นพิเศษ
+จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่เป็นข้อมูลที่มีลักษณะการกระจายแบบสม่ำเสมอโดยไม่มีค่าช่วงใดช่วงหนึ่งกระจุกตัวมากเป็นพิเศษ
 
 ## 9.ข้อเสนอแนะ (Recommendations)
 - จากข้อมูลใน Dataset นี้ในการตัดสินใจเลือกนำ AI มาใช้แทนที่แรงงานบางตำแหน่งควรพิจารณาจากค่า AI Automation Risk (%) ที่มีระดับสูงและทำการวิเคราะห์ข้อมูลรายตำแหน่งแทน
