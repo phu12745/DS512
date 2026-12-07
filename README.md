@@ -83,7 +83,7 @@ Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years),
 
 ![AI_Impact_Level](AI_Impact_Level.png)
 
-คำอธิบาย: 
+จากกราฟพบว่าค่า AI Exposure (%) และ AI Automation Risk (%) มีความสัมพันธ์ในระดับต่ำ โดยกลุ่ม Low มีแนวโน้มเป็นบวกเล็กน้อย ในขณะที่กลุ่ม Moderate และ High มีแนวโน้มเป็นลบเล็กน้อย นอกจากนี้ข้อมูลยังมีการกระจายตัวสูงในทุกกลุ่ม
 
 ### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
 
