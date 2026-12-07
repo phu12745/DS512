@@ -64,8 +64,9 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 ## 6.การวิเคราะห์ข้อมูลเชิงสำรวจ (Exploratory Data Analysis: EDA)
 - ตรวจสอบการกระจายของข้อมูลแต่ละตัวแปร
 - วิเคราะห์ความสัมพันธ์ระหว่างตัวแปรด้วย Correlation Heatmap
-- วิเคราะห์ 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด
 - การใช้กราฟ Pie Chart เพื่อแสดงความแตกต่างของข้อมูล
+- วิเคราะห์ 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด
+![Top10High](Top10High.png)
 
 ## 7.ผลการวิเคราะห์ข้อมูล (Results)
 จากการวิเคราะห์ข้อมูลผ่านกราฟต่างๆ สามารถสรุปความสัมพันธ์ของตัวแปรที่สำคัญได้ดังนี้:
@@ -101,9 +102,7 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 
 คำอธิบาย: ค่าเฉลี่ยของ Education Level ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
-### 5. 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุด
 
-![Top10High](Top10High.png)
 
 ## 8.บทสรุป (Conclusion)
 จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Title, Job Status, AI Exposure (%), Remote Work Ratio (%), Median Salary, Experience Required (Years), Job Growth Rate (%), Industry, Education Level, Gender Diversity (%), Location เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่เป็นข้อมูลที่มีลักษณะการกระจายแบบสม่ำเสมอโดยไม่มีค่าช่วงใดช่วงหนึ่งกระจุกตัวมากเป็นพิเศษ
