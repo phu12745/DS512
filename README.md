@@ -66,7 +66,10 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 - วิเคราะห์ความสัมพันธ์ระหว่างตัวแปรด้วย Correlation Heatmap
 - การใช้กราฟ Pie Chart เพื่อแสดงความแตกต่างของข้อมูล
 - วิเคราะห์ 10 อันดับตำแหน่งงานที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด
+
 ![Top10High](Top10High.png)
+
+![Top10Low](Top10Low.png)
 
 ## 7.ผลการวิเคราะห์ข้อมูล (Results)
 จากการวิเคราะห์ข้อมูลผ่านกราฟต่างๆ สามารถสรุปความสัมพันธ์ของตัวแปรที่สำคัญได้ดังนี้:
@@ -82,13 +85,13 @@ Job Title, Industry, Job Status, AI Exposure (%), Remote Work Ratio (%), Median 
 
 ![AI_Impact_Level](AI_Impact_Level.png)
 
-คำอธิบาย: กลุ่ม Decreasing มีค่าเฉลี่ยอยู่ที่ 49.68% น้อยกว่ากลุ่ม Increasing ที่มีค่าเฉลี่ยอยู่ที่ 50.08% โดยทั้ง 2 กลุ่มมีระดับความเสี่ยงใกล้เคียงกันอย่างมาก (แตกต่างกันเพียงแค่ประมาณ 0.40% เท่านั้น)
+คำอธิบาย: 
 
 ### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
 
 ![Job_Status](Job_Status.png)
 
-คำอธิบาย:
+คำอธิบาย: กลุ่ม Decreasing มีค่าเฉลี่ยอยู่ที่ 49.68% น้อยกว่ากลุ่ม Increasing ที่มีค่าเฉลี่ยอยู่ที่ 50.08% โดยทั้ง 2 กลุ่มมีระดับความเสี่ยงใกล้เคียงกันอย่างมาก (แตกต่างกันเพียงแค่ประมาณ 0.40% เท่านั้น)
 
 ### 3. ความสัมพันธ์ระหว่าง Experience Required (Years) ที่มีต่อ AI Automation Risk (%)
 
