@@ -17,7 +17,7 @@ SMART Objectives: ในมุมมองของผู้บริหาร�
 ## 3. คำถามและสมมติฐาน (Questions & Hypothesis)
 **คำถาม (Questions)**
 - ตำแหน่งงานใดที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด 10 อันดับแรก
-- ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Increasing และ Unchanging ใช่หรือไม่
+- ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Unchanging และ Increasing ตามลำดับใช่หรือไม่
 - AI Exposure (%) ที่มี AI Impact Level ระดับ High น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk(%) มากกว่า AI Exposure (%) ที่มี AI Impact Level ระดับ Moderate และระดับ Low ตามลำดับใช่หรือไม่
 - Remote Work Ratio (%) น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk (%) ใช่หรือไม่
 - ยิ่ง Experience Required (Years) อยู่ในระดับที่ต่ำลง ยิ่งส่งผลให้มีค่าเฉลี่ย AI Automation Risk (%) ในระดับที่สูงขึ้นใช่หรือไม่
@@ -83,25 +83,25 @@ Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years),
 
 ![AI_Impact_Level](AI_Impact_Level.png)
 
-จากกราฟพบว่าค่า AI Exposure (%) และ AI Automation Risk (%) มีความสัมพันธ์ในระดับต่ำ โดยกลุ่ม Low มีแนวโน้มเป็นบวกเล็กน้อย ในขณะที่กลุ่ม Moderate และ High มีแนวโน้มเป็นลบเล็กน้อย นอกจากนี้ข้อมูลยังมีการกระจายตัวสูงในทุกกลุ่ม
+จากกราฟพบว่าค่า AI Exposure (%) และ AI Automation Risk (%) มีความสัมพันธ์ในระดับต่ำ โดย AI Impact Level ในกลุ่ม Low มีแนวโน้มเป็นบวกเล็กน้อย ในขณะที่กลุ่ม Moderate และ High มีแนวโน้มเป็นลบเล็กน้อย นอกจากนี้ข้อมูลยังมีการกระจายตัวสูงในทุกกลุ่ม
 
 ### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
 
 ![Job_Status](Job_Status.png)
 
-คำอธิบาย: กลุ่ม Decreasing มีค่าเฉลี่ยอยู่ที่ 49.68% น้อยกว่ากลุ่ม Increasing ที่มีค่าเฉลี่ยอยู่ที่ 50.08% โดยทั้ง 2 กลุ่มมีระดับความเสี่ยงใกล้เคียงกันอย่างมาก (แตกต่างกันเพียงแค่ประมาณ 0.40% เท่านั้น)
+จากกราฟพบว่ากลุ่ม Decreasing มีค่าเฉลี่ยอยู่ที่ 49.68% น้อยกว่ากลุ่ม Increasing ที่มีค่าเฉลี่ยอยู่ที่ 50.08% โดยทั้ง 2 กลุ่มมีระดับความเสี่ยงใกล้เคียงกันอย่างมาก (แตกต่างกันเพียงแค่ประมาณ 0.40% เท่านั้น)
 
 ### 3. ความสัมพันธ์ระหว่าง Experience Required (Years) ที่มีต่อ AI Automation Risk (%)
 
 ![Experience_Required](Experience_Required.png)
 
-คำอธิบาย: ทุกช่วงประสบการณ์มีค่ามัธยฐานและค่าเฉลี่ยความเสี่ยงที่ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
+จากกราฟพบว่าทุกช่วงประสบการณ์มีค่ามัธยฐานและค่าเฉลี่ยความเสี่ยงที่ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
 ### 4. ความสัมพันธ์ระหว่าง Education Level ที่มีต่อ AI Automation Risk (%)
 
 ![Education_Level](Education_Level.png)
 
-คำอธิบาย: ค่าเฉลี่ยของ Education Level ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
+จากกราฟพบว่าค่าเฉลี่ยของ Education Level ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
 ## 8.บทสรุป (Conclusion)
 จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่เป็นข้อมูลที่มีลักษณะการกระจายแบบสม่ำเสมอโดยไม่มีค่าช่วงใดช่วงหนึ่งกระจุกตัวมากเป็นพิเศษ
