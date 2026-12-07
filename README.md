@@ -101,7 +101,7 @@ Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years),
 
 ![Education_Level](Education_Level.png)
 
-จากกราฟพบว่าค่าเฉลี่ยของ Education Level ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
+จากกราฟพบว่าค่าเฉลี่ยของ Education Level ในแต่ละ Level มีความใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
 ## 8.บทสรุป (Conclusion)
 จากการวิเคราะห์ข้อมูลใน Dataset นี้พบว่าลักษณะงานต่างๆดังนี้ เช่น Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) ในระดับต่ำและไม่สามารถที่จะใช้ลักษณะงานต่างๆเหล่านี้นำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้ นอกจากนี้ตัวแปรส่วนใหญ่เป็นข้อมูลที่มีลักษณะการกระจายแบบสม่ำเสมอโดยไม่มีค่าช่วงใดช่วงหนึ่งกระจุกตัวมากเป็นพิเศษ
