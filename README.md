@@ -16,7 +16,6 @@ SMART Objectives: ในมุมมองของผู้บริหาร�
 
 ## 3. คำถามและสมมติฐาน (Questions & Hypothesis)
 **คำถาม (Questions)**
-- ตำแหน่งงานใดที่มีค่า AI Automation Risk (%) สูงที่สุดและต่ำที่สุด 10 อันดับแรก
 - ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Unchanging และ Increasing ตามลำดับใช่หรือไม่
 - AI Exposure (%) ที่มี AI Impact Level ระดับ High น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk(%) มากกว่า AI Exposure (%) ที่มี AI Impact Level ระดับ Moderate และระดับ Low ตามลำดับใช่หรือไม่
 - Remote Work Ratio (%) น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk (%) ใช่หรือไม่
