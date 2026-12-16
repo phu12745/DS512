@@ -86,8 +86,9 @@ Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years),
 
 ### 3. ความสัมพันธ์ระหว่าง Experience Required (Years) ที่มีต่อ AI Automation Risk (%)
 
-![Experience_Required1](Experience_Required1.png)
-![Experience_Required2](Experience_Required2.png)
+![Experience_Required(1)](Experience_Required(1).png)
+
+![Experience_Required(2)](Experience_Required(2).png)
 
 จากกราฟพบว่าทุกช่วงประสบการณ์มีค่ามัธยฐานและค่าเฉลี่ยความเสี่ยงที่ใกล้เคียงกันรอบๆ 49-50% อย่างสม่ำเสมอ
 
