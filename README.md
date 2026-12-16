@@ -78,7 +78,7 @@ Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years),
 จากกราฟ Heatmap แสดงให้เห็นถึงความสัมพันธ์ระหว่างตัวแปรต่างๆ กับ `AI Automation Risk (%)` โดยพบว่า:
 - ทุกตัวแปรมีความสัมพันธ์ต่อ AI Automation Risk (%) ในระดับที่ต่ำมาก
 
-### 2. ค่าเฉลี่ย AI Automation Risk (%) แยกตาม Job Status
+### 2. ความสัมพันธ์ระหว่าง Job Status ที่มีต่อ AI Automation Risk (%)
 
 ![Job_Status](Job_Status.png)
 
