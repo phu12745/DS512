@@ -16,11 +16,11 @@ SMART Objectives: ในมุมมองของผู้บริหาร�
 
 ## 3. คำถามและสมมติฐาน (Questions & Hypothesis)
 **คำถาม (Questions)**
-- ตำแหน่งงานที่มี Job Status เป็น Decreasing มีค่าเฉลี่ย AI Automation Risk (%) สูงกว่าตำแหน่งงานที่มี Job Status เป็น Unchanging และ Increasing ตามลำดับใช่หรือไม่
-- AI Exposure (%) ที่มี AI Impact Level ระดับ High น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk(%) มากกว่า AI Exposure (%) ที่มี AI Impact Level ระดับ Moderate และระดับ Low ตามลำดับใช่หรือไม่
-- Remote Work Ratio (%) น่าจะมีความสัมพันธ์เชิงบวกต่อค่า AI Automation Risk (%) ใช่หรือไม่
-- ยิ่ง Experience Required (Years) อยู่ในระดับที่ต่ำลง ยิ่งส่งผลให้มีค่าเฉลี่ย AI Automation Risk (%) ในระดับที่สูงขึ้นใช่หรือไม่
-- ยิ่ง Education Level อยู่ในระดับที่ต่ำลง ยิ่งส่งผลให้มีค่าเฉลี่ย AI Automation Risk (%) ในระดับที่สูงขึ้นใช่หรือไม่
+- ตำแหน่งงานที่มี Job Status แตกต่างกัน มีค่าเฉลี่ย AI Automation Risk (%) แตกต่างกันหรือไม่ และกลุ่มใดมีค่าเฉลี่ยสูงที่สุด?
+- AI Exposure (%) มีความสัมพันธ์กับ AI Automation Risk (%) ในทิศทางใด และมีความสัมพันธ์มากน้อยเพียงใด? 
+- Remote Work Ratio (%) มีความสัมพันธ์กับ AI Automation Risk (%) ในทิศทางใด และมีความสัมพันธ์มากน้อยเพียงใด?
+- ตำแหน่งงานที่ Experience Required (Years) แตกต่างกัน มีค่าเฉลี่ย AI Automation Risk (%) แตกต่างกันอย่างไร และตำแหน่งงานที่ต้องการประสบการณ์น้อยมีค่าเฉลี่ยความเสี่ยงสูงกว่าหรือไม่?
+- ตำแหน่งงานที่ต้องการ Education Level แตกต่างกัน มีค่าเฉลี่ย AI Automation Risk (%) แตกต่างกันหรือไม่ และระดับใดมีค่าเฉลี่ยสูงที่สุด?
 
 **สมมติฐาน (Hypothesis)**
 Job Status, AI Exposure (%), Remote Work Ratio (%), Experience Required (Years), Education Level เป็นปัจจัยที่มีความสัมพันธ์ต่อค่า AI Automation Risk (%) และสามารถนำมาใช้เป็นเกณฑ์ในการเลือกนำ AI มาใช้แทนที่แรงงานในบางตำแหน่งได้
